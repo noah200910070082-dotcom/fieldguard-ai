@@ -46,6 +46,10 @@ FieldGuard AI 提出"**感知 → 决策 → 执行 → 反馈**"完整闭环方
 
 ---
 
+![智護田的 3D 農田數位孿生，呈現地塊、感測器和監控介面](docs/assets/portfolio-preview.jpg)
+
+[開啟上圖的 3D 示範](https://noah200910070082-dotcom.github.io/fieldguard-ai/farm-twin.html)
+
 ## 🔧 硬件架构设计
 
 系统采用 **"上位机 + 下位机"双层协同架构**，为后续硬件接入预留完整框架：
